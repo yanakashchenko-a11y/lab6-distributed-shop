@@ -1,0 +1,5 @@
+state.env
+*.env
+*.pem
+*.tfstate
+__pycache__/
